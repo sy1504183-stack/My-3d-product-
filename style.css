@@ -1,0 +1,19 @@
+/* Body के लिए स्टाइल */
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw; /* चौड़ाई पूरी स्क्रीन के बराबर */
+    height: 100vh; /* ऊंचाई पूरी स्क्रीन के बराबर */
+    display: flex;
+    justify-content: center; /* कंटेंट को हॉरिजॉन्टली सेंटर में लाएगा */
+    align-items: center; /* कंटेंट को वर्टिकली सेंटर में लाएगा */
+    background-color: #f0f0f0; /* हल्का ग्रे बैकग्राउंड */
+}
+
+/* 3D मॉडल व्यूअर के लिए स्टाइल */
+model-viewer {
+    width: 90%;
+    height: 90%;
+    max-width: 600px; /* अधिकतम चौड़ाई */
+    border-radius: 15px; /* कोनों को थोड़ा गोल करेगा */
+}
